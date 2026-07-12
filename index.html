@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Personal Finance Tracker</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Chart JS -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <div class="logo">
+
+            💰 Finance Tracker
+
+        </div>
+
+        <button id="themeToggle">
+
+            🌙
+
+        </button>
+
+    </header>
+
+    <!-- ================= MAIN ================= -->
+
+    <main class="container">
+
+        <!-- ================= SUMMARY ================= -->
+
+        <section class="summary">
+
+            <div class="card">
+
+                <h3>Current Balance</h3>
+
+                <h2 id="balance">₹0</h2>
+
+            </div>
+
+            <div class="card income">
+
+                <h3>Total Income</h3>
+
+                <h2 id="income">₹0</h2>
+
+            </div>
+
+            <div class="card expense">
+
+                <h3>Total Expense</h3>
+
+                <h2 id="expense">₹0</h2>
+
+            </div>
+
+            <div class="card savings">
+
+                <h3>Savings</h3>
+
+                <h2 id="savings">₹0</h2>
+
+            </div>
+
+        </section>
+
+        <!-- ================= FORM ================= -->
+
+        <section class="transaction-form">
+
+            <h2>Add Transaction</h2>
+
+            <form id="financeForm">
+
+                <input type="text" id="title" placeholder="Transaction Title" required>
+
+                <input type="number" id="amount" placeholder="Amount" required>
+
+                <input type="date" id="date" required>
+
+                <select id="type">
+
+                    <option value="income">Income</option>
+
+                    <option value="expense">Expense</option>
+
+                </select>
+
+                <select id="category">
+
+                    <option>Salary</option>
+
+                    <option>Freelance</option>
+
+                    <option>Food</option>
+
+                    <option>Shopping</option>
+
+                    <option>Travel</option>
+
+                    <option>Bills</option>
+
+                    <option>Entertainment</option>
+
+                    <option>Others</option>
+
+                </select>
+
+                <button type="submit">
+
+                    Add Transaction
+
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- ================= FILTERS ================= -->
+
+        <section class="filters">
+
+            <input type="text"
+                id="search"
+                placeholder="🔍 Search Transaction">
+
+            <select id="filterCategory">
+
+                <option value="all">All Categories</option>
+
+                <option>Salary</option>
+
+                <option>Freelance</option>
+
+                <option>Food</option>
+
+                <option>Shopping</option>
+
+                <option>Travel</option>
+
+                <option>Bills</option>
+
+                <option>Entertainment</option>
+
+                <option>Others</option>
+
+            </select>
+
+            <select id="sort">
+
+                <option value="latest">
+
+                    Latest First
+
+                </option>
+
+                <option value="oldest">
+
+                    Oldest First
+
+                </option>
+
+            </select>
+
+        </section>
+
+        <!-- ================= CHARTS ================= -->
+
+        <section class="charts">
+
+            <div class="chart-card">
+
+                <h3>Income vs Expense</h3>
+
+                <canvas id="pieChart"></canvas>
+
+            </div>
+
+            <div class="chart-card">
+
+                <h3>Financial Overview</h3>
+
+                <canvas id="barChart"></canvas>
+
+            </div>
+
+        </section>
+
+        <!-- ================= HISTORY ================= -->
+
+        <section class="history">
+
+            <h2>Transaction History</h2>
+
+            <ul id="transactionList">
+
+            </ul>
+
+        </section>
+
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <p>
+
+            © 2026 Personal Finance Tracker
+
+            <br>
+
+            Built with ❤️ using HTML, CSS & JavaScript
+
+        </p>
+
+    </footer>
+
+    <!-- ================= JS ================= -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
